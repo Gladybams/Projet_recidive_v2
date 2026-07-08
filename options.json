@@ -1,0 +1,72 @@
+{
+  "Race - Ethnicity": [
+    "American Indian or Alaska Native - Hispanic",
+    "American Indian or Alaska Native - Non-Hispanic",
+    "Asian or Pacific Islander - Hispanic",
+    "Asian or Pacific Islander - Non-Hispanic",
+    "Black -",
+    "Black - Hispanic",
+    "Black - Non-Hispanic",
+    "N/A -",
+    "Not Mentioned",
+    "White -",
+    "White - Hispanic",
+    "White - Non-Hispanic"
+  ],
+  "Age At Release": [
+    "25-34",
+    "35-44",
+    "45-54",
+    "55 and Older",
+    "Not Mentioned",
+    "Under 25"
+  ],
+  "Convicting Offense Classification": [
+    "A Felony",
+    "Aggravated Misdemeanor",
+    "B Felony",
+    "C Felony",
+    "D Felony",
+    "Felony - Enhanced",
+    "Felony - Enhancement to Original Penalty",
+    "Felony - Mandatory Minimum",
+    "Other Felony",
+    "Other Felony (Old Code)",
+    "Other Misdemeanor",
+    "Serious Misdemeanor",
+    "Sexual Predator Community Supervision",
+    "Simple Misdemeanor",
+    "Special Sentence 2005"
+  ],
+  "Convicting Offense Type": [
+    "Drug",
+    "Other",
+    "Property",
+    "Public Order",
+    "Violent"
+  ],
+  "Main Supervising District": [
+    "1JD",
+    "2JD",
+    "3JD",
+    "4JD",
+    "5JD",
+    "6JD",
+    "7JD",
+    "8JD",
+    "ISC",
+    "Interstate Compact",
+    "Not Mentioned"
+  ],
+  "Release type: Paroled to Detainer united": [
+    "Discharged End of Sentence",
+    "Not Mentioned",
+    "Parole",
+    "Paroled to Detainer",
+    "Special Sentence"
+  ],
+  "Part of Target Population": [
+    "No",
+    "Yes"
+  ]
+}

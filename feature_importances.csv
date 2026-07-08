@@ -1,0 +1,57 @@
+feature,importance
+cat__Main Supervising District_Not Mentioned,0.1916438039144037
+remainder__Fiscal Year Released,0.08554660764315397
+cat__Release type: Paroled to Detainer united_Parole,0.053643523336494935
+cat__Main Supervising District_5JD,0.04713192765593925
+cat__Part of Target Population_No,0.04249929249708977
+cat__Part of Target Population_Yes,0.037941314190657244
+cat__Convicting Offense Type_Violent,0.03684205806742911
+cat__Age At Release_55 and Older,0.027060722594951146
+cat__Release type: Paroled to Detainer united_Discharged End of Sentence,0.026680899395674296
+cat__Main Supervising District_ISC,0.025494088891881855
+cat__Convicting Offense Classification_Aggravated Misdemeanor,0.023871803591222412
+cat__Age At Release_Under 25,0.022401929604994188
+cat__Age At Release_45-54,0.021066161374196365
+cat__Age At Release_25-34,0.02046051084873835
+cat__Race - Ethnicity_White - Hispanic,0.019913420310746284
+cat__Release type: Paroled to Detainer united_Not Mentioned,0.019334417759802294
+cat__Race - Ethnicity_White - Non-Hispanic,0.019055846039522553
+cat__Release type: Paroled to Detainer united_Special Sentence,0.018682020486413493
+cat__Convicting Offense Classification_D Felony,0.01851797336662978
+cat__Main Supervising District_Interstate Compact,0.018125037686815657
+cat__Convicting Offense Classification_C Felony,0.017333524827572798
+cat__Convicting Offense Type_Property,0.01718295178669777
+cat__Convicting Offense Type_Other,0.01636947049989378
+cat__Race - Ethnicity_Black - Non-Hispanic,0.016248088869844888
+cat__Convicting Offense Type_Drug,0.015088605198096777
+cat__Main Supervising District_1JD,0.014826979923637523
+cat__Age At Release_35-44,0.014088461583369447
+cat__Main Supervising District_2JD,0.0119381988106
+cat__Convicting Offense Type_Public Order,0.011676899964938217
+cat__Convicting Offense Classification_Felony - Enhancement to Original Penalty,0.010797495257562843
+cat__Release type: Paroled to Detainer united_Paroled to Detainer,0.009346989769674173
+cat__Main Supervising District_7JD,0.008916156323155431
+cat__Convicting Offense Classification_B Felony,0.008729597939431826
+cat__Race - Ethnicity_American Indian or Alaska Native - Non-Hispanic,0.008127420739795773
+cat__Main Supervising District_8JD,0.00711812213619923
+cat__Main Supervising District_3JD,0.006999882115443859
+cat__Main Supervising District_4JD,0.00596010691850807
+cat__Convicting Offense Classification_Special Sentence 2005,0.004697976653938287
+cat__Main Supervising District_6JD,0.004189911496734131
+cat__Race - Ethnicity_Asian or Pacific Islander - Non-Hispanic,0.004187169906510075
+cat__Convicting Offense Classification_Felony - Enhanced,0.0026695075194987433
+cat__Convicting Offense Classification_Serious Misdemeanor,0.0026626552884063638
+cat__Race - Ethnicity_Not Mentioned,0.0013003333891236715
+cat__Race - Ethnicity_Black - Hispanic,0.0012718591379320904
+cat__Race - Ethnicity_American Indian or Alaska Native - Hispanic,0.0007007144118598631
+cat__Convicting Offense Classification_Felony - Mandatory Minimum,0.0005176441306495038
+cat__Race - Ethnicity_White -,0.00039955636103159277
+cat__Convicting Offense Classification_Other Felony,0.0002478129379077334
+cat__Race - Ethnicity_Asian or Pacific Islander - Hispanic,0.0001700458447901686
+cat__Race - Ethnicity_N/A -,0.00011213402974540652
+cat__Convicting Offense Classification_A Felony,8.394895615231976e-05
+cat__Age At Release_Not Mentioned,3.982054162370876e-05
+cat__Convicting Offense Classification_Simple Misdemeanor,3.636839123788153e-05
+cat__Race - Ethnicity_Black -,2.6708650349732366e-05
+cat__Convicting Offense Classification_Sexual Predator Community Supervision,1.848142384375818e-05
+cat__Convicting Offense Classification_Other Felony (Old Code),5.039007485836956e-06
