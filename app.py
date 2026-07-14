@@ -1,5 +1,5 @@
 """
-Démo Streamlit — Projet de fin d'études : Prévenir les cas de récidive
+Démo Streamlit - Projet de fin d'études : Prévenir les cas de récidive
 grâce à la data science.
 
 Usage : streamlit run app.py
@@ -9,7 +9,7 @@ import joblib
 import pandas as pd
 import streamlit as st
 
-st.set_page_config(page_title="Analyse de la récidive — Projet de fin d'études", page_icon="📊", layout="centered")
+st.set_page_config(page_title="Analyse de la récidive - Projet de fin d'études", page_icon="📊", layout="centered")
 
 # ---------- Chargement du modèle et des options ----------
 @st.cache_resource
@@ -28,13 +28,13 @@ options = load_options()
 
 # ---------- En-tête ----------
 st.title("📊 Analyse des facteurs de récidive")
-st.caption("Projet de fin d'études — Data Science")
+st.caption("Projet de fin d'études - Data Science")
 
 st.info(
     "**À visée pédagogique.** Ce modèle est entraîné sur un jeu de données public "
     "concernant des sorties de prison en Iowa (États-Unis, 2010-2015). Il illustre une "
     "démarche de machine learning et sert à explorer des tendances statistiques "
-    "agrégées — ce n'est **pas** un outil de prédiction individuelle fiable, et il ne "
+    "agrégées - ce n'est **pas** un outil de prédiction individuelle fiable, et il ne "
     "doit pas être utilisé pour une décision réelle concernant une personne."
 )
 
@@ -45,7 +45,7 @@ with st.expander("ℹ️ À propos du modèle"):
           de récidive à 3 ans (26 020 individus, sorties 2010-2015).
         - **Modèle** : Random Forest (choisi après comparaison honnête de 4 algorithmes
           sur les métriques accuracy / precision / recall / F1 / ROC-AUC).
-        - **Performance test** : ROC-AUC ≈ 0.68, accuracy ≈ 0.61 — ce qui reflète un
+        - **Performance test** : ROC-AUC ≈ 0.68, accuracy ≈ 0.61 - ce qui reflète un
           signal statistique réel mais modéré : ce type de prédiction reste
           intrinsèquement incertain avec ces seules variables.
         - **Limite connue** : le taux de récidive dépend de bien plus de facteurs que
@@ -73,7 +73,7 @@ st.caption(
     "aux données publiques d'origine et à l'analyse statistique du projet. Son usage "
     "dans un outil de scoring individuel réel est une pratique controversée et "
     "potentiellement discriminatoire (cf. les débats autour d'outils comme COMPAS aux "
-    "États-Unis) — elle ne devrait jamais fonder une décision individuelle."
+    "États-Unis) - elle ne devrait jamais fonder une décision individuelle."
 )
 
 if st.button("Estimer", type="primary", use_container_width=True):

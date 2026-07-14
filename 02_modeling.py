@@ -1,5 +1,5 @@
 """
-Modélisation propre — sans fuite de données, avec one-hot encoding,
+Modélisation propre - sans fuite de données, avec one-hot encoding,
 comparaison honnête de plusieurs modèles.
 """
 import pandas as pd

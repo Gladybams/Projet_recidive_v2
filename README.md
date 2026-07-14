@@ -1,4 +1,4 @@
-# Prévenir les cas de récidive grâce à la data science — v2
+# Prévenir les cas de récidive grâce à la data science - v2
 
 Version révisée du projet de fin d'études (2019). Objectif : identifier les facteurs
 associés à la récidive et comparer plusieurs modèles de machine learning sur un jeu de
@@ -13,7 +13,7 @@ données public (Iowa Department of Corrections, 26 020 individus, sorties 2010-
 - **Preprocessing propre** : one-hot encoding au lieu d'un mapping arbitraire de
   catégories vers des entiers.
 - **Comparaison honnête de modèles** : Régression Logistique, Random Forest, Gradient
-  Boosting, SVM — avec les mêmes métriques (accuracy, precision, recall, F1, ROC-AUC).
+  Boosting, SVM - avec les mêmes métriques (accuracy, precision, recall, F1, ROC-AUC).
 - **Ajout du test statistique manquant** : chi-carré d'indépendance pour répondre
   formellement à la deuxième problématique du projet.
 - **Démo interactive** ajoutée (Streamlit).
