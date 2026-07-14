@@ -1,4 +1,4 @@
-# Prévenir les cas de récidive grâce à la data science — v2
+# Prévenir les cas de récidive grâce à la data science : v2
 
 Version révisée du projet de fin d'études (2019). Objectif : identifier les facteurs
 associés à la récidive et comparer plusieurs modèles de machine learning sur un jeu de
