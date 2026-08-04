@@ -1,0 +1,17 @@
+name: Keep Streamlit App Awake
+
+on:
+  schedule:
+    # Toutes les 6 heures
+    - cron: '0 */6 * * *'
+  workflow_dispatch:
+    # Permet de le lancer manuellement depuis l'onglet Actions sur GitHub
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Ping Streamlit app
+        run: |
+          echo "Ping de l'application à $(date)"
+          curl -s -o /dev/null -w "Code de réponse HTTP : %{http_code}\n" https://gladyprojetrecidive.streamlit.app
