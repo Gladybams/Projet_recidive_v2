@@ -14,4 +14,4 @@ jobs:
       - name: Ping Streamlit app
         run: |
           echo "Ping de l'application à $(date)"
-          curl -sL -o /dev/null -w "Code de réponse HTTP : %{http_code}\n" https://gladyprojetrecidive.streamlit.app
+          curl -s --retry 3 -o /dev/null -w "Code de réponse HTTP : %{http_code}\n" https://gladyprojetrecidive.streamlit.app || true
